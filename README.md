@@ -31,12 +31,17 @@ SaltLab-Game/
 └── vite.config.ts                 # base: '/'（自定义域根路径）
 ```
 
-## 为未来预留
+## 子路径挂载
 
-以下路径将陆续通过 GitHub Actions 聚合其他 Repository 的构建产物：
+已挂载：
 
 ```text
-/teriri-blocks/
+/teriri-blocks/   TeririBlocks v0.1.0（teriri-blocks 构建产物聚合）
+```
+
+为未来预留：
+
+```text
 /project-x/
 ```
 
