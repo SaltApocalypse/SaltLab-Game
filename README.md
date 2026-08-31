@@ -36,7 +36,7 @@ SaltLab-Game/
 已挂载：
 
 ```text
-/teriri-blocks/   TeririBlocks v0.2.0（teriri-blocks 构建产物聚合）
+/teriri-blocks/   TeririBlocks v0.3.0（teriri-blocks 构建产物聚合）
 ```
 
 为未来预留：
