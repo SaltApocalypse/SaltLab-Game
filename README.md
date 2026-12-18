@@ -21,6 +21,8 @@ React · Vite · TypeScript · TanStack Router · Tailwind CSS · DaisyUI · Luc
 SaltLab-Game/
 ├── .github/workflows/deploy.yml   # 构建 + GitHub Pages 部署
 ├── public/
+│   ├── blue-mars-ops/           # Blue Mars Ops 公开试玩版
+│   ├── teriri-blocks/           # TeririBlocks
 │   └── 404.html                   # 未知路径的 404（当前同样跳转主站）
 ├── src/
 │   ├── index.css                  # Tailwind + DaisyUI
@@ -37,6 +39,7 @@ SaltLab-Game/
 
 ```text
 /teriri-blocks/   TeririBlocks v0.3.1（teriri-blocks 构建产物聚合）
+/blue-mars-ops/  Blue Mars Ops v0.2.0（公开试玩快照）
 ```
 
 为未来预留：
