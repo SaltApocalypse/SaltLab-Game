@@ -39,7 +39,7 @@ SaltLab-Game/
 
 ```text
 /teriri-blocks/   TeririBlocks v0.3.1（teriri-blocks 构建产物聚合）
-/blue-mars-ops/  Blue Mars Ops v1.0.0（公开试玩快照）
+/blue-mars-ops/  Blue Mars Ops v1.0.1（公开试玩快照）
 ```
 
 为未来预留：
